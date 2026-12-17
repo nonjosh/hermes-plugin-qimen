@@ -1,0 +1,14 @@
+{
+  "name": "qimen",
+  "label": "奇門遁甲",
+  "description": "奇門遁甲：問事（現在一刻）、本命盤（出生年月日時）、年命、吉時掃描、月盤、九宮盤面、解讀與辭典；直接在 Hermes Web UI 互動顯示。",
+  "icon": "Compass",
+  "version": "1.1.0",
+  "tab": {
+    "path": "/qimen",
+    "position": "end"
+  },
+  "entry": "dist/index.js",
+  "css": "dist/style.css",
+  "api": "plugin_api.py"
+}

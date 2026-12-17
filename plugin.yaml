@@ -1,0 +1,13 @@
+name: qimen
+version: 1.1.0
+description: "奇門遁甲 (Qi Men Dun Jia) — 本機奇門遁甲引擎：時家奇門（拆補法）、月家奇門、本命盤（命盤／終身局）、九宮盤（八門／九星／八神／天地盤干）、格局與十干剋應、用神解讀、擇時掃描；內置 Hermes Web UI／桌面 App 互動頁面（/qimen）。"
+author: "Hermes local plugin (based on the Qi Men Dun Jia books by Joey Yap)"
+license: "Code MIT; content summarised from the source books — see README"
+provides_tools:
+  - qimen_cast_chart
+  - qimen_month_chart
+  - qimen_life_chart
+  - qimen_interpret
+  - qimen_find_times
+  - qimen_glossary
+  - qimen_about
